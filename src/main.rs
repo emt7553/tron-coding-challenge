@@ -3,7 +3,7 @@ use regex::Regex;
 use crate::competition::CompetitionSettings;
 use crate::engine::game_engine::GameSettings;
 use crate::players::example_bot::ExampleBot;
-use crate::{engine::prelude::*, players::human_controlled_bot::HumanControlledBot};
+use crate::{engine::prelude::*};
 
 use crate::players::*;
 use competition::{Competition, CompetitionPlayer};
@@ -19,7 +19,7 @@ pub const RANDOM_SPAWNS: bool = true;
 
 // Set these to your desired bots for testing!
 /// The bot controlling player "O"
-type OBot = HumanControlledBot;
+type OBot = ExampleBot;
 /// The bot controlling player "X"
 type XBot = ExampleBot;
 
@@ -39,6 +39,18 @@ fn main() {
                 CompetitionPlayer::new_player::<jack_papel_bots::hallucinator::Hallucinator>(),
                 CompetitionPlayer::new_player::<jack_papel_bots::rip_and_tear::RipAndTear>(),
                 CompetitionPlayer::new_player::<jack_papel_bots::freedom_eater::FreedomEater>(),
+                CompetitionPlayer::new_player::<ai_army::SpaceHog>(),
+                CompetitionPlayer::new_player::<ai_army::CornerHound>(),
+                CompetitionPlayer::new_player::<ai_army::MirrorMaze>(),
+                CompetitionPlayer::new_player::<ai_army::TrapMaster>(),
+                CompetitionPlayer::new_player::<ai_army::WallRunner>(),
+                CompetitionPlayer::new_player::<ai_army::ShadowStalker>(),
+                CompetitionPlayer::new_player::<ai_army::ShadowBot>(),
+                CompetitionPlayer::new_player::<ai_army::CorridorTrapBot>(),
+                CompetitionPlayer::new_player::<ai_army::VoronoiBot>(),
+                CompetitionPlayer::new_player::<ai_army::WallCutterBot>(),
+                CompetitionPlayer::new_player::<ai_army::BerserkerBot>(),
+                CompetitionPlayer::new_player::<ai_army::VultureBot>(),
                 // Add your bot here!
             ])
         },
